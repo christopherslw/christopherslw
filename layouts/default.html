@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
     <style>
         body {
-            /* restore default sans-serif system font stack */
             font-family: system-ui, -apple-system, BlinkMacSystemFont,
                          "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             max-width: 900px;
@@ -24,7 +23,7 @@
         }
         header nav {
             display: flex;
-            flex-wrap: wrap; /* links wrap onto a second line on narrow screens */
+            flex-wrap: wrap;
             gap: 4px 24px;
         }
         header nav a {
@@ -35,12 +34,11 @@
             text-decoration: underline;
         }
         img, video {
-            max-width: 100%;  /* never wider than the screen */
-            max-height: 450px; /* Set your desired maximum height here */
+            max-width: 100%;
+            max-height: 50px;
             width: auto;
             height: auto;
         }
-        /* Figures: image centered, caption always underneath */
         figure {
             margin: 1.5em 0;
             text-align: center;
@@ -59,7 +57,7 @@
         .headshot {
             float: right;
             max-width: 45%;
-            max-height: 400px;
+            max-height: 50px;
             margin: 0 0 10px 20px;
         }
 
@@ -97,7 +95,7 @@
         <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
         <nav>
             <a href="{{ site.baseurl }}/">Home</a>
-            <a href="{{ site.baseurl }}/research.html">Research</a>
+            <a href="{{ site.baseurl }}/research.md">Research</a>
             <a href="https://github.com/christopherslw" target="_blank">GitHub</a>
         </nav>
     </header>
