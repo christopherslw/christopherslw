@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <style>
+        body {
+            /* restore default sans-serif system font stack */
+            font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                         "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background-color: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            padding: 10px 0;
+        }
+        header nav {
+            display: flex;
+            flex-wrap: wrap; /* links wrap onto a second line on narrow screens */
+            gap: 4px 24px;
+        }
+        header nav a {
+            text-decoration: none;
+            color: #333;
+        }
+        header nav a:hover {
+            text-decoration: underline;
+        }
+        img, video {
+            max-width: 100%;  /* never wider than the screen */
+            max-height: 450px; /* Set your desired maximum height here */
+            width: auto;
+            height: auto;
+        }
+        /* Figures: image centered, caption always underneath */
+        figure {
+            margin: 1.5em 0;
+            text-align: center;
+        }
+        figure img {
+            display: block;
+            margin: 0 auto;
+        }
+        figcaption {
+            margin-top: 0.5em;
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 0.95em;
+        }
+
+        .headshot {
+            float: right;
+            max-width: 45%;
+            max-height: 400px;
+            margin: 0 0 10px 20px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 0 14px;
+            }
+            header {
+                position: static; 
+            }
+            header h1 {
+                font-size: 1.5em;
+                margin: 0.3em 0;
+            }
+            .headshot {
+                float: none;
+                display: block;
+                max-width: 70%;
+                max-height: none;
+                margin: 0 auto 15px;
+            }
+        }
+        a {
+            color: #003366 !important; 
+            text-decoration: underline !important;
+        }
+        a:hover {
+            color: #0066cc !important;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+        <nav>
+            <a href="{{ site.baseurl }}/">Home</a>
+            <a href="{{ site.baseurl }}/research.html">Research</a>
+            <a href="https://github.com/christopherslw" target="_blank">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+        {{ content }}
+    </main>
+
+</body>
+</html>
