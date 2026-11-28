@@ -4,7 +4,7 @@ title: Chris
 ---
 
 <div>
-    <img src="photos/headshot.jpeg" style="height: 100px; width: 100px" alt="Chris" class="headshot">
+    <img src="photos/headshot.jpeg" style="height: 500px; width: 500px" alt="Chris" class="headshot">
 </div>
 
 <style>
