@@ -4,13 +4,13 @@ title: Chris
 ---
 
 <div>
-    <img src="photos/headshot.jpeg" alt="Chris" class="headshot">
+    <img src="photos/headshot.jpeg" style="height: 100px; width: 100px" alt="Chris" class="headshot">
 </div>
 
 <style>
   p { 
     font-family: Georgia, serif; 
-    text-align: justify; /* Ensures text is flush on both left and right sides */
+    text-align: justify;
   }
 </style>
 
