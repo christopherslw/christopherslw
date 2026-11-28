@@ -16,7 +16,7 @@ title: Chris
 
 # Chris
 
-I am on the 2026-2027 job market.
+I am a research assistant at UC Santa Barbara studying high-dimensional statistics.
 
 - [Google Scholar](https://scholar.google.com/citations?user=afhdQOAAAAAJ&hl=en&authuser=2)
 - [christopherwagner@ucsb.edu](mailto:christopherwagner@ucsb.edu)
