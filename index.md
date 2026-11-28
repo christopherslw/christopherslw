@@ -16,7 +16,7 @@ title: Chris
 
 #  About me
 
-I am an Analyst at [NCPA](https://www.ncpa.com/) and a research assistant at [UC Santa Barbara](https://www.pstat.ucsb.edu/) working on problems in high-dimensional statistics and geographic information science. My interests broadly involve developing statistical and computational methods for studying complex biological systems and the phenomena that emerge out of interactions among many interconnected variables to deepen our understanding of diseases and environmental health. I am thus very interested in using **networks**, **high-dimensional statistics**, and **graphical models** to analyze **dependent data** collected from studies in various fields such as genomics, neuroscience, and environmental science. 
+I am currently an Analyst at [NCPA](https://www.ncpa.com/) and a Research Assistant at [UC Santa Barbara](https://www.pstat.ucsb.edu/) working on problems in high-dimensional statistics and geographic information science. My interests broadly involve developing statistical and computational methods for studying complex biological systems and the phenomena that emerge out of interactions among many interconnected variables to deepen our understanding of diseases and environmental health. I am thus very interested in using **networks**, **high-dimensional statistics**, and **graphical models** to analyze **dependent data** collected from studies in various fields such as genomics, neuroscience, and environmental science. 
 
 - [Google Scholar](https://scholar.google.com/citations?user=afhdQOAAAAAJ&hl=en&authuser=2)
 - [christopherwagner@ucsb.edu](mailto:christopherwagner@ucsb.edu)
@@ -26,13 +26,13 @@ I am an Analyst at [NCPA](https://www.ncpa.com/) and a research assistant at [UC
 
 # In preparation
 
-(2026) Spectral graph varying coefficient model
+(2026) Spectral graph varying coefficient model.
 
 # Publications
 
 **Wagner, C.**, Alizadeh, D., & Dodge, S. (2026). PathVGAE: a path-based variational graph autoencoder for learning to rank roads. *International Journal of Geographical Information Science*, 1–21. [https://doi.org/10.1080/13658816.2025.2580410](https://doi.org/10.1080/13658816.2025.2580410)
 
-**Wagner, C.**, Dodge, S., & Alizadeh, D., (2025) Identifying resilient communities in road networks: a path-based embedding approach. *The proceedings of the 13th International Conference on Geographic Information Science*, Christchurch, New Zealand. [https://doi.org/10.4230/LIPIcs.GIScience.2025.9] (https://doi.org/10.4230/LIPIcs.GIScience.2025.9)
+**Wagner, C.**, Dodge, S., & Alizadeh, D., (2025) Identifying resilient communities in road networks: a path-based embedding approach. *The proceedings of the 13th International Conference on Geographic Information Science*, Christchurch, New Zealand. [https://doi.org/10.4230/LIPIcs.GIScience.2025.9](https://doi.org/10.4230/LIPIcs.GIScience.2025.9)
 
 
 # Conference presentations
