@@ -24,7 +24,7 @@ I am currently an Analyst at [NCPA](https://www.ncpa.com/) and a Research Assist
 
 <div style="clear: both;"></div>
 
-# In preparation
+# Papers in preparation
 
 (2026) Spectral graph varying coefficient model. [link to draft](ucsb.edu)
 
