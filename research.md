@@ -5,9 +5,9 @@ title: Research
 
 # Papers in preparation
 
-(2026) Spectral graph varying coefficient model. [link to draft](ucsb.edu)
+(2026) Spectral graph varying coefficient model.
 
-(2026) Location-wise directed acyclic graph estimation for uncovering natural disaster propagation. [link to draft](ucsb.edu)
+(2026) Location-wise directed acyclic graph estimation for uncovering natural disaster propagation.
 
 # Publications
 
