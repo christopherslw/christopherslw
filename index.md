@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Chris
+title: Chris Wagner
 ---
 
 <div>
@@ -16,7 +16,7 @@ title: Chris
 
 #  About me
 
-I am a Research Assistant affiliated with [UC Santa Barbara](https://www.pstat.ucsb.edu/). Currently, I am working on flexible semiparametric regression for high-dimensional network-linked data and graphical model estimation for uncovering disruption propagations after natural disasters. I am broadly interested in devloping methods using **network analysis**, **high-dimensional statistics**, and **graphical models** to study interactions between human health and the environment. 
+I am a researcher affiliated with [UC Santa Barbara](https://www.pstat.ucsb.edu/) and an analyst at [NCPA](https://www.ncpa.com/). Currently, I am working on flexible semiparametric regression for high-dimensional network-linked data and graphical model estimation for uncovering disruption propagations after natural disasters. I am broadly interested in devloping methods using **network analysis**, **high-dimensional statistics**, and **graphical models** to study interactions between human health and the environment.
 
 - [Google Scholar](https://scholar.google.com/citations?user=afhdQOAAAAAJ&hl=en&authuser=2)
 - [christopherwagner@ucsb.edu](mailto:christopherwagner@ucsb.edu)
