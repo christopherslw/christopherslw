@@ -21,3 +21,4 @@ title: Research
 "Estimating spatiotemporal mobility dependence networks during natural disasters", *33rd International Conference on Geoinformatics.* National University of Singapore, Singapore, July 2026.
 
 “Resilience community detection in road networks", *13th International Conference on Geographic Information Science.* University of Canterbury, Christchurch, New Zealand, August 2025.
+
