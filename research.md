@@ -5,7 +5,7 @@ title: Research
 
 ## Papers in preparation
 
-(2026) Spectral graph varying coefficient model.
+(2026) Spectral graph varying coefficient model. [link to draft](https://drive.google.com/drive/u/2/folders/1zmEYR2lgnhjp2hPeQTJezp1dSZOPwc2P)
 
 (2026) Location-wise directed acyclic graph estimation for uncovering natural disaster propagation.
 
