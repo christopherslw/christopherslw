@@ -3,7 +3,9 @@ layout: default
 title: Chris Wagner
 ---
 
-I am passionate about making software accessible and easy to use. Here is my attempt at that through my research projects:
+I am passionate about making software accessible and easy to use. Here is my attempt at that through various projects:
+
+- [Placer Wildfire Risk Map](https://christopherslw.github.io/placer-wildfire-map/): Interactive map of wildfire risk, using historical wildfire data, demographic information, and road network disruption analysis to estimate travel delay times due to road closure.
 
 - [sgvc](https://github.com/christopherslw/sgvc): R implementation of the spectral graph varying-coefficient model for high-dimensional network-linked data, using spectral embeddings.
 
